@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Cozy Match",
+    "slug": "cozy-match",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "android": {
+      "package": "com.ornek.cozymatch",
+      "versionCode": 1,
+      "permissions": [
+        "android.permission.MODIFY_AUDIO_SETTINGS"
+      ]
+    },
+    "plugins": [
+      "expo-sqlite",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": false,
+          "recordAudioAndroid": false,
+          "enableBackgroundPlayback": false
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "080f3a3f-5dd8-459a-824b-c7aa2855ece0"
+      }
+    }
+  }
+}
