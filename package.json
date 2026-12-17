@@ -23,7 +23,7 @@
     "expo-sqlite": "55.0.20",
     "react": "19.2.0",
     "react-native": "0.83.10",
-    "react-native-google-mobile-ads": "16.5.0",
+    "react-native-google-mobile-ads": "16.0.0",
     "react-native-url-polyfill": "4.0.0"
   },
   "devDependencies": {
